@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>760</width><height>345</height></rect></property>
+  <property name="windowTitle"><string>Digital Signature - RSA &amp; ECC</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label"><property name="geometry"><rect><x>0</x><y>10</y><width>760</width><height>30</height></rect></property><property name="font"><font><pointsize>14</pointsize><weight>75</weight><bold>true</bold></font></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="text"><string>DIGITAL SIGNATURE: RSA &amp; ECC</string></property></widget>
+   <widget class="QLabel" name="label_2"><property name="geometry"><rect><x>20</x><y>55</y><width>80</width><height>20</height></rect></property><property name="text"><string>Information:</string></property></widget>
+   <widget class="QTextEdit" name="txt_info"><property name="geometry"><rect><x>100</x><y>50</y><width>640</width><height>70</height></rect></property></widget>
+   <widget class="QLabel" name="label_rsa"><property name="geometry"><rect><x>20</x><y>135</y><width>340</width><height>22</height></rect></property><property name="font"><font><pointsize>14</pointsize><weight>75</weight><bold>true</bold></font></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="text"><string>RSA</string></property></widget>
+   <widget class="QPushButton" name="btn_gen_keys_rsa"><property name="geometry"><rect><x>20</x><y>165</y><width>110</width><height>26</height></rect></property><property name="text"><string>Generate Keys</string></property></widget>
+   <widget class="QLabel" name="label_3"><property name="geometry"><rect><x>20</x><y>205</y><width>80</width><height>20</height></rect></property><property name="text"><string>Signature:</string></property></widget>
+   <widget class="QTextEdit" name="txt_sign_rsa"><property name="geometry"><rect><x>100</x><y>200</y><width>270</width><height>80</height></rect></property></widget>
+   <widget class="QPushButton" name="btn_sign_rsa"><property name="geometry"><rect><x>100</x><y>295</y><width>100</width><height>28</height></rect></property><property name="text"><string>Sign</string></property></widget>
+   <widget class="QPushButton" name="btn_verify_rsa"><property name="geometry"><rect><x>270</x><y>295</y><width>100</width><height>28</height></rect></property><property name="text"><string>Verify</string></property></widget>
+   <widget class="QLabel" name="label_ecc"><property name="geometry"><rect><x>400</x><y>135</y><width>340</width><height>22</height></rect></property><property name="font"><font><pointsize>14</pointsize><weight>75</weight><bold>true</bold></font></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="text"><string>ECC</string></property></widget>
+   <widget class="QPushButton" name="btn_gen_keys_ecc"><property name="geometry"><rect><x>400</x><y>165</y><width>110</width><height>26</height></rect></property><property name="text"><string>Generate Keys</string></property></widget>
+   <widget class="QLabel" name="label_4"><property name="geometry"><rect><x>400</x><y>205</y><width>80</width><height>20</height></rect></property><property name="text"><string>Signature:</string></property></widget>
+   <widget class="QTextEdit" name="txt_sign_ecc"><property name="geometry"><rect><x>480</x><y>200</y><width>260</width><height>80</height></rect></property></widget>
+   <widget class="QPushButton" name="btn_sign_ecc"><property name="geometry"><rect><x>480</x><y>295</y><width>100</width><height>28</height></rect></property><property name="text"><string>Sign</string></property></widget>
+   <widget class="QPushButton" name="btn_verify_ecc"><property name="geometry"><rect><x>640</x><y>295</y><width>100</width><height>28</height></rect></property><property name="text"><string>Verify</string></property></widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
