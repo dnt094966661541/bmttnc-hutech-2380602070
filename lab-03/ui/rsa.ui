@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>808</width><height>310</height></rect></property>
+  <property name="windowTitle"><string>RSA Cipher</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label"><property name="geometry"><rect><x>0</x><y>10</y><width>808</width><height>30</height></rect></property><property name="font"><font><pointsize>14</pointsize><weight>75</weight><bold>true</bold></font></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="text"><string>RSA CIPHER</string></property></widget>
+   <widget class="QPushButton" name="btn_gen_keys"><property name="geometry"><rect><x>600</x><y>12</y><width>110</width><height>26</height></rect></property><property name="text"><string>Generate Keys</string></property></widget>
+   <widget class="QLabel" name="label_2"><property name="geometry"><rect><x>20</x><y>60</y><width>80</width><height>20</height></rect></property><property name="text"><string>Plain Text:</string></property></widget>
+   <widget class="QTextEdit" name="txt_plain_text"><property name="geometry"><rect><x>100</x><y>55</y><width>280</width><height>80</height></rect></property></widget>
+   <widget class="QLabel" name="label_3"><property name="geometry"><rect><x>20</x><y>160</y><width>80</width><height>20</height></rect></property><property name="text"><string>CipherText:</string></property></widget>
+   <widget class="QTextEdit" name="txt_cipher_text"><property name="geometry"><rect><x>100</x><y>155</y><width>280</width><height>80</height></rect></property></widget>
+   <widget class="QPushButton" name="btn_encrypt"><property name="geometry"><rect><x>120</x><y>255</y><width>100</width><height>28</height></rect></property><property name="text"><string>Encrypt</string></property></widget>
+   <widget class="QPushButton" name="btn_decrypt"><property name="geometry"><rect><x>260</x><y>255</y><width>100</width><height>28</height></rect></property><property name="text"><string>Decrypt</string></property></widget>
+   <widget class="QLabel" name="label_4"><property name="geometry"><rect><x>410</x><y>60</y><width>80</width><height>20</height></rect></property><property name="text"><string>Information:</string></property></widget>
+   <widget class="QTextEdit" name="txt_info"><property name="geometry"><rect><x>490</x><y>55</y><width>300</width><height>80</height></rect></property></widget>
+   <widget class="QLabel" name="label_5"><property name="geometry"><rect><x>410</x><y>160</y><width>80</width><height>20</height></rect></property><property name="text"><string>Signature:</string></property></widget>
+   <widget class="QTextEdit" name="txt_sign"><property name="geometry"><rect><x>490</x><y>155</y><width>300</width><height>80</height></rect></property></widget>
+   <widget class="QPushButton" name="btn_sign"><property name="geometry"><rect><x>510</x><y>255</y><width>100</width><height>28</height></rect></property><property name="text"><string>Sign</string></property></widget>
+   <widget class="QPushButton" name="btn_verify"><property name="geometry"><rect><x>660</x><y>255</y><width>100</width><height>28</height></rect></property><property name="text"><string>Verify</string></property></widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
